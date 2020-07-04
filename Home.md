@@ -6,4 +6,4 @@
 
 [7568번 덩치](https://github.com/soulsystem00/beakjoon/wiki/7568)  
 
-[1018번 체스판 다시 칠하기](https://github.com/soulsystem00/beakjoon/wiki/1018) 
+[1018번 체스판 다시 칠하기](https://github.com/soulsystem00/beakjoon/wiki/1018%EB%B2%88-%EC%B2%B4%EC%8A%A4%ED%8C%90-%EB%8B%A4%EC%8B%9C-%EC%B9%A0%ED%95%98%EA%B8%B0) 
