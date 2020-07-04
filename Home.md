@@ -1,9 +1,9 @@
 각 문제별로 페이지 만듬
 
-[2798번 블랙잭](https://github.com/soulsystem00/beakjoon/wiki/2798)  
+[2798번 블랙잭](https://github.com/soulsystem00/beakjoon/wiki/2798%EB%B2%88-%EB%B8%94%EB%9E%99%EC%9E%AD)  
 
-[2231번 분해합](https://github.com/soulsystem00/beakjoon/wiki/2231)  
+[2231번 분해합](https://github.com/soulsystem00/beakjoon/wiki/2231%EB%B2%88-%EB%B6%84%ED%95%B4%ED%95%A9)  
 
-[7568번 덩치](https://github.com/soulsystem00/beakjoon/wiki/7568)  
+[7568번 덩치](https://github.com/soulsystem00/beakjoon/wiki/7568%EB%B2%88-%EB%8D%A9%EC%B9%98)  
 
 [1018번 체스판 다시 칠하기](https://github.com/soulsystem00/beakjoon/wiki/1018%EB%B2%88-%EC%B2%B4%EC%8A%A4%ED%8C%90-%EB%8B%A4%EC%8B%9C-%EC%B9%A0%ED%95%98%EA%B8%B0) 
